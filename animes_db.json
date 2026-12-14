@@ -1,8 +1,8 @@
 {
   "fonte": "https://animesdigital.org",
-  "atualizado": "2026-12-07 13:47:25",
-  "total_animes": 4884,
-  "total_episodios": 94713,
+  "atualizado": "2026-12-14 19:47:12",
+  "total_animes": 4895,
+  "total_episodios": 94815,
   "total_links": 85785,
   "animes": [
     {
@@ -37069,6 +37069,154 @@
       ]
     },
     {
+      "nome": "Ao Haru Ride",
+      "tipo": "anime",
+      "audio": "legendado",
+      "url": "https://animesdigital.org/anime/a/aoharurb002jju",
+      "poster": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+      "descricao": "Yoshioka Futaba tem algumas razões pelas quais ela quer “reiniciar” sua imagem e vida como estudante de colegial. Porque ela é fofa, ela foi isolada pelas amigas no Fundamental, e por causa de um mal-entendido, ela não conseguiu ter os sentimentos correspondidos pelo único garoto que ela sempre gostou, Tanaka. Agora no Colegial, ela está determinada a ser o mais vulgar possível para que suas amigas não fiquem com ciúmes dela. Satisfeita ao viver sua vida dessa maneira, ela reencontra o Tanaka, mas agora ele está sob o nome de Mabuchi Kou. Ele fala pra ela que sentia o mesmo por ela quando eles eram mais jovens, mas que agora as coisas podem nunca mais serem as mesmas. Futaba será capaz de continuar seu amor, que nem nunca começou há três anos atrás?",
+      "generos": [
+        "Comédia",
+        "Drama",
+        "Romance",
+        "Shoujo",
+        "Vida Escolar"
+      ],
+      "info": {
+        "Ano": "2014",
+        "Estúdio": "Production IG"
+      },
+      "detalhado": true,
+      "episodios": [
+        {
+          "episodio": 1,
+          "nome": "Ao Haru Ride Episódio 01",
+          "url": "https://animesdigital.org/video/a/1572b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 2,
+          "nome": "Ao Haru Ride Episódio 02",
+          "url": "https://animesdigital.org/video/a/1571b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 3,
+          "nome": "Ao Haru Ride Episódio 03",
+          "url": "https://animesdigital.org/video/a/1570b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 4,
+          "nome": "Ao Haru Ride Episódio 04",
+          "url": "https://animesdigital.org/video/a/1569b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 5,
+          "nome": "Ao Haru Ride Episódio 05",
+          "url": "https://animesdigital.org/video/a/1568b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 6,
+          "nome": "Ao Haru Ride Episódio 06",
+          "url": "https://animesdigital.org/video/a/1567b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 7,
+          "nome": "Ao Haru Ride Episódio 07",
+          "url": "https://animesdigital.org/video/a/1566b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 8,
+          "nome": "Ao Haru Ride Episódio 08",
+          "url": "https://animesdigital.org/video/a/1565b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 9,
+          "nome": "Ao Haru Ride Episódio 09",
+          "url": "https://animesdigital.org/video/a/1564",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 10,
+          "nome": "Ao Haru Ride Episódio 10",
+          "url": "https://animesdigital.org/video/a/1563",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 11,
+          "nome": "Ao Haru Ride Episódio 11",
+          "url": "https://animesdigital.org/video/a/1562b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 12,
+          "nome": "Ao Haru Ride Episódio 12",
+          "url": "https://animesdigital.org/video/a/1561b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 13,
+          "nome": "Ao Haru Ride Episódio 13",
+          "url": "https://animesdigital.org/video/a/113114b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "3 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 14,
+          "nome": "Ao Haru Ride Episódio 14",
+          "url": "https://animesdigital.org/video/a/113115b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-ao-haru-ride-todos-os-episodios-online-animesdigital.jpg",
+          "data": "3 anos atrás",
+          "hls": null,
+          "blogger": null
+        }
+      ]
+    },
+    {
       "nome": "Ao No Exorcist",
       "tipo": "anime",
       "audio": "legendado",
@@ -45069,6 +45217,144 @@
       ]
     },
     {
+      "nome": "Aria The Animation",
+      "tipo": "anime",
+      "audio": "legendado",
+      "url": "https://animesdigital.org/anime/a/aria-the-animation003gqagf",
+      "poster": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+      "descricao": "A série centra-se no cotidiano de Akari Mizunanashi, uma garota que se mudou da Terra para a cidade Neo-Venezia do planeta Aqua. Aqua é um belo planeta envolvido completamente pela água artificialmente. Akari treina para se poder tornar uma undine, que é o nome da profissão da remadora de Aqua. Ela vai trabalhar na corporação Aria, onde passa a viver com Alicia Florença, uma undine profissional, conhecidas como \"prima\". Como não é de Neo Venezia ela se diverte bastante tanto em seguir seu sonho, como em suas descobertas.",
+      "generos": [
+        "Drama",
+        "Fantasia",
+        "Ficção Científica",
+        "Shounen"
+      ],
+      "info": {
+        "Ano": "2005",
+        "Estúdio": "Hal Film Maker"
+      },
+      "detalhado": true,
+      "episodios": [
+        {
+          "episodio": 1,
+          "nome": "Aria The Animation Episódio 01",
+          "url": "https://animesdigital.org/video/a/1743b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 2,
+          "nome": "Aria The Animation Episódio 02",
+          "url": "https://animesdigital.org/video/a/1742z001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 3,
+          "nome": "Aria The Animation Episódio 03",
+          "url": "https://animesdigital.org/video/a/1741b001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 4,
+          "nome": "Aria The Animation Episódio 04",
+          "url": "https://animesdigital.org/video/a/1740",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 5,
+          "nome": "Aria The Animation Episódio 05",
+          "url": "https://animesdigital.org/video/a/1739",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 6,
+          "nome": "Aria The Animation Episódio 06",
+          "url": "https://animesdigital.org/video/a/1738",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 7,
+          "nome": "Aria The Animation Episódio 07",
+          "url": "https://animesdigital.org/video/a/1737z001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 8,
+          "nome": "Aria The Animation Episódio 08",
+          "url": "https://animesdigital.org/video/a/1736",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 9,
+          "nome": "Aria The Animation Episódio 09",
+          "url": "https://animesdigital.org/video/a/1735",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 10,
+          "nome": "Aria The Animation Episódio 10",
+          "url": "https://animesdigital.org/video/a/1734",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 11,
+          "nome": "Aria The Animation Episódio 11",
+          "url": "https://animesdigital.org/video/a/1733b001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 12,
+          "nome": "Aria The Animation Episódio 12",
+          "url": "https://animesdigital.org/video/a/1732z001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 13,
+          "nome": "Aria The Animation Episódio 13",
+          "url": "https://animesdigital.org/video/a/1731",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-animation-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        }
+      ]
+    },
+    {
       "nome": "Aria The Origination",
       "tipo": "anime",
       "audio": "legendado",
@@ -45210,6 +45496,143 @@
       "tipo": "anime",
       "audio": "legendado",
       "url": "https://animesdigital.org/anime/a/ariatheorigination001",
+      "poster": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+      "descricao": "Em Neo Venezia, Akari, Aika e Alice continuam a trabalhar com afinco para o dia em que se tornar pleno direito Prima Undine (um profissional guia turístico gondoleiro). As meninas vieram muito desde que começaram a sua formação, e eles estão se formando lentamente os seus próprios estilos dists como guias turísticos para a cidade. Na longa jornada em direção a sua meta, as meninas têm contado com os conselhos de seus idosos a partir de suas respectivas empresas: o paciente e entender Alicia da Aria Company, a rigorosa e adequada de Akira Himeya Company, eo desajeitado Athena ainda cuidar de Orange Planet Company. Será que as garotas ser capaz de misturar os conselhos de seus mentores com o seu conhecimento pessoal adquirido de Neo Venezia para tornar-se louvável Prima Ondinas? Bem-vindo mais uma vez a Neo Venezia;. cidade que personifica calor e tranqüilidade Read more at http://myanimelist.net/anime/3297/Aria_the_Origination#lbMJIpqrVC2wFALM.99",
+      "generos": [
+        "Fantasia",
+        "Ficção Científica",
+        "Vida Escolar"
+      ],
+      "info": {
+        "Ano": "2008",
+        "Estúdio": "Hal Film Maker"
+      },
+      "detalhado": true,
+      "episodios": [
+        {
+          "episodio": 1,
+          "nome": "Aria The Origination Episódio 01",
+          "url": "https://animesdigital.org/video/a/1728",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 2,
+          "nome": "Aria The Origination Episódio 02",
+          "url": "https://animesdigital.org/video/a/1727",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 3,
+          "nome": "Aria The Origination Episódio 03",
+          "url": "https://animesdigital.org/video/a/1726",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 4,
+          "nome": "Aria The Origination Episódio 04",
+          "url": "https://animesdigital.org/video/a/1725",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 5,
+          "nome": "Aria The Origination Episódio 05",
+          "url": "https://animesdigital.org/video/a/1724",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 6,
+          "nome": "Aria The Origination Episódio 06",
+          "url": "https://animesdigital.org/video/a/1723",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 7,
+          "nome": "Aria The Origination Episódio 07",
+          "url": "https://animesdigital.org/video/a/1722",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 8,
+          "nome": "Aria The Origination Episódio 08",
+          "url": "https://animesdigital.org/video/a/1721",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 9,
+          "nome": "Aria The Origination Episódio 09",
+          "url": "https://animesdigital.org/video/a/1720",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 10,
+          "nome": "Aria The Origination Episódio 10",
+          "url": "https://animesdigital.org/video/a/1719",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 11,
+          "nome": "Aria The Origination Episódio 11",
+          "url": "https://animesdigital.org/video/a/1718",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 12,
+          "nome": "Aria The Origination Episódio 12",
+          "url": "https://animesdigital.org/video/a/1717",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 13,
+          "nome": "Aria The Origination Episódio 13",
+          "url": "https://animesdigital.org/video/a/1716",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
+          "data": "5 anos atrás",
+          "hls": null,
+          "blogger": null
+        }
+      ]
+    },
+    {
+      "nome": "Aria The Origination",
+      "tipo": "anime",
+      "audio": "legendado",
+      "url": "https://animesdigital.org/anime/a/ariatheorigination001fdavad",
       "poster": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-aria-the-origination-todos-os-episodios-online-animesdigital.jpg",
       "descricao": "Em Neo Venezia, Akari, Aika e Alice continuam a trabalhar com afinco para o dia em que se tornar pleno direito Prima Undine (um profissional guia turístico gondoleiro). As meninas vieram muito desde que começaram a sua formação, e eles estão se formando lentamente os seus próprios estilos dists como guias turísticos para a cidade. Na longa jornada em direção a sua meta, as meninas têm contado com os conselhos de seus idosos a partir de suas respectivas empresas: o paciente e entender Alicia da Aria Company, a rigorosa e adequada de Akira Himeya Company, eo desajeitado Athena ainda cuidar de Orange Planet Company. Será que as garotas ser capaz de misturar os conselhos de seus mentores com o seu conhecimento pessoal adquirido de Neo Venezia para tornar-se louvável Prima Ondinas? Bem-vindo mais uma vez a Neo Venezia;. cidade que personifica calor e tranqüilidade Read more at http://myanimelist.net/anime/3297/Aria_the_Origination#lbMJIpqrVC2wFALM.99",
       "generos": [
@@ -68195,6 +68618,163 @@
           "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
           "data": "3 anos atrás",
           "hls": "https://cdn-sv01.maximaimg.online/stream/b/bakemonogatari/15.mp4/index.m3u8",
+          "blogger": null
+        }
+      ]
+    },
+    {
+      "nome": "Bakemonogatari",
+      "tipo": "anime",
+      "audio": "legendado",
+      "url": "https://animesdigital.org/anime/a/bakemonogatari-1",
+      "poster": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+      "descricao": "A história gira em Koyomi Araragi, um estudante do terceiro ano que recentemente sobreviveu a um ataque de vampiros, e se misturado com todos os tipos de aparições encontra.: Deuses, fantasmas, mitos e espíritos",
+      "generos": [
+        "Drama",
+        "Mistério",
+        "Romance",
+        "Sobrenatural",
+        "Vampiros"
+      ],
+      "info": {
+        "Ano": "2009",
+        "Estúdio": "Shaft"
+      },
+      "detalhado": true,
+      "episodios": [
+        {
+          "episodio": 1,
+          "nome": "Bakemonogatari Episódio 01",
+          "url": "https://animesdigital.org/video/a/78546bx",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 2,
+          "nome": "Bakemonogatari Episódio 02",
+          "url": "https://animesdigital.org/video/a/78545b",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 3,
+          "nome": "Bakemonogatari Episódio 03",
+          "url": "https://animesdigital.org/video/a/78544",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 4,
+          "nome": "Bakemonogatari Episódio 04",
+          "url": "https://animesdigital.org/video/a/78543",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 5,
+          "nome": "Bakemonogatari Episódio 05",
+          "url": "https://animesdigital.org/video/a/78542",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 6,
+          "nome": "Bakemonogatari Episódio 06",
+          "url": "https://animesdigital.org/video/a/78541z00212e",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 7,
+          "nome": "Bakemonogatari Episódio 07",
+          "url": "https://animesdigital.org/video/a/78540t",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 8,
+          "nome": "Bakemonogatari Episódio 08",
+          "url": "https://animesdigital.org/video/a/78539",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 9,
+          "nome": "Bakemonogatari Episódio 09",
+          "url": "https://animesdigital.org/video/a/78538",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 10,
+          "nome": "Bakemonogatari Episódio 10",
+          "url": "https://animesdigital.org/video/a/78537z001cd",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 11,
+          "nome": "Bakemonogatari Episódio 11",
+          "url": "https://animesdigital.org/video/a/78536",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 12,
+          "nome": "Bakemonogatari Episódio 12",
+          "url": "https://animesdigital.org/video/a/78535",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 13,
+          "nome": "Bakemonogatari Episódio 13",
+          "url": "https://animesdigital.org/video/a/78534g",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 14,
+          "nome": "Bakemonogatari Episódio 14",
+          "url": "https://animesdigital.org/video/a/78533e",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 15,
+          "nome": "Bakemonogatari Episódio 15",
+          "url": "https://animesdigital.org/video/a/78532d001xs",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2023/05/assistir-bakemonogatari-todos-os-episodios-online-animes-online-210x300.jpg",
+          "data": "4 anos atrás",
+          "hls": null,
           "blogger": null
         }
       ]
@@ -147652,6 +148232,19 @@
           "blogger": null
         }
       ]
+    },
+    {
+      "nome": "Brtnrtss003Fv",
+      "tipo": "anime",
+      "audio": "legendado",
+      "url": "https://animesdigital.org/anime/a/brtnrtss003fv",
+      "poster": "",
+      "descricao": "",
+      "generos": [],
+      "info": {},
+      "detalhado": false,
+      "episodios": [],
+      "nome_provisorio": true
     },
     {
       "nome": "Btooom",
@@ -255492,6 +256085,116 @@
       ]
     },
     {
+      "nome": "Dragon Ball Super: Beerus",
+      "tipo": "anime",
+      "audio": "legendado",
+      "url": "https://animesdigital.org/anime/a/dragon-ball-super-beerus-25",
+      "poster": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-dragon-ball-super-beerus-todos-os-episodios-online-animes-online.jpg",
+      "descricao": "Dragon Ball Super: Beerus: Um projeto iniciado há alguns anos, é a nova edição APRIMORADA do anime Dragon Ball Super . Aprimorada com a mais recente expressão visual, cada cena, especialmente as de batalha, é ainda mais imersiva, proporcionando uma reprodução mais fiel e detalhada da obra original de Akira Toriyama, e oferecendo uma qualidade que certamente irá satisfazer plenamente o público.",
+      "generos": [
+        "Ação",
+        "Aventura",
+        "Fantasia"
+      ],
+      "info": {
+        "Ano": "2026",
+        "Estúdio": "Toei Animation"
+      },
+      "detalhado": true,
+      "episodios": [
+        {
+          "episodio": 1,
+          "nome": "Dragon Ball Super: Beerus Episódio 01",
+          "url": "https://animesdigital.org/video/a/139235",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-dragon-ball-super-beerus-todos-os-episodios-online-animes-online.jpg",
+          "data": "2 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 2,
+          "nome": "Dragon Ball Super: Beerus Episódio 02",
+          "url": "https://animesdigital.org/video/a/139315",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-dragon-ball-super-beerus-todos-os-episodios-online-animes-online.jpg",
+          "data": "2 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 3,
+          "nome": "Dragon Ball Super: Beerus Episódio 03",
+          "url": "https://animesdigital.org/video/a/139402",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-dragon-ball-super-beerus-todos-os-episodios-online-animes-online.jpg",
+          "data": "2 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 4,
+          "nome": "Dragon Ball Super: Beerus Episódio 04",
+          "url": "https://animesdigital.org/video/a/139472",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-dragon-ball-super-beerus-todos-os-episodios-online-animes-online.jpg",
+          "data": "1 mês atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 5,
+          "nome": "Dragon Ball Super: Beerus Episódio 05",
+          "url": "https://animesdigital.org/video/a/139550",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-dragon-ball-super-beerus-todos-os-episodios-online-animes-online.jpg",
+          "data": "1 mês atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 6,
+          "nome": "Dragon Ball Super: Beerus Episódio 06",
+          "url": "https://animesdigital.org/video/a/139647",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-dragon-ball-super-beerus-todos-os-episodios-online-animes-online.jpg",
+          "data": "4 semanas atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 7,
+          "nome": "Dragon Ball Super: Beerus Episódio 07",
+          "url": "https://animesdigital.org/video/a/139824",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-dragon-ball-super-beerus-todos-os-episodios-online-animes-online.jpg",
+          "data": "3 semanas atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 8,
+          "nome": "Dragon Ball Super: Beerus Episódio 08",
+          "url": "https://animesdigital.org/video/a/139897",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-dragon-ball-super-beerus-todos-os-episodios-online-animes-online.jpg",
+          "data": "2 semanas atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 9,
+          "nome": "Dragon Ball Super: Beerus Episódio 09",
+          "url": "https://animesdigital.org/video/a/139962",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-dragon-ball-super-beerus-todos-os-episodios-online-animes-online.jpg",
+          "data": "1 semana atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 10,
+          "nome": "Dragon Ball Super: Beerus Episódio 10",
+          "url": "https://animesdigital.org/video/a/140039",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-dragon-ball-super-beerus-todos-os-episodios-online-animes-online.jpg",
+          "data": "1 dia atrás",
+          "hls": null,
+          "blogger": null
+        }
+      ]
+    },
+    {
       "nome": "Dragon Ball Super: Beerus Dublado",
       "tipo": "anime",
       "audio": "dublado",
@@ -311391,6 +312094,38 @@
           "imagem": "https://animesdigital.org/wp-content/uploads/2024/01/Fullmetal-Alchemist-filme-1-categoria.jpg",
           "data": "3 anos atrás",
           "hls": "https://cdn-sv01.maximaimg.online/stream/f/fullmetal-alchemist-the-conqueror-of-shamballa-filme/01.mp4/index.m3u8",
+          "blogger": null
+        }
+      ]
+    },
+    {
+      "nome": "Fullmetal Alchemist: The Conqueror of Shamballa",
+      "tipo": "anime",
+      "audio": "legendado",
+      "url": "https://animesdigital.org/anime/a/fullmetal-alchemist-the-conqueror-of-shamballa-2t",
+      "poster": "https://animesdigital.org/wp-content/uploads/2024/01/Fullmetal-Alchemist-filme-1-categoria.jpg",
+      "descricao": "Filme de Fullmetal Alchemist (2003). Munique, Alemanha, 1923. Dois anos se passaram desde que Edward Elric foi arrastado de seu próprio mundo para o nosso, deixando para trás seu país, seus amigos e seu irmão mais novo, Alphonse. Despojado de seus poderes alquímicos, ele tem pesquisado foguetes o tempo todo com Alphonse Heiderich, um jovem que se parece com seu próprio irmão, na esperança de um dia encontrar um caminho de volta para casa. Seus esforços até agora se mostraram infrutíferos, mas depois de dar uma mão a uma cigana problemática, Edward é jogado em uma série de eventos que podem causar estragos nos dois mundos. Enquanto isso, em seu próprio mundo, Alphonse Elric se aventura mais profundamente nos mistérios da alquimia, em busca de uma maneira de se encontrar com seu irmão mais velho.",
+      "generos": [
+        "Comédia",
+        "Drama",
+        "Fantasia",
+        "Histórico",
+        "Militar",
+        "Shounen"
+      ],
+      "info": {
+        "Ano": "2005",
+        "Estúdio": "BONES"
+      },
+      "detalhado": true,
+      "episodios": [
+        {
+          "episodio": 1,
+          "nome": "Fullmetal Alchemist: The Conqueror of Shamballa Episódio 01",
+          "url": "https://animesdigital.org/video/a/110516b001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2024/01/Fullmetal-Alchemist-filme-1-categoria.jpg",
+          "data": "3 anos atrás",
+          "hls": null,
           "blogger": null
         }
       ]
@@ -436839,6 +437574,130 @@
           "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
           "data": "7 meses atrás",
           "hls": "https://cdn-sv01.maximaimg.online/stream/j/jujutsu-kaisen-3-dublado/12.mp4/index.m3u8",
+          "blogger": null
+        }
+      ]
+    },
+    {
+      "nome": "Jujutsu Kaisen 3 Dublado",
+      "tipo": "anime",
+      "audio": "dublado",
+      "url": "https://animesdigital.org/anime/a/jujutsu-kaisen-3-dublado-todos-episodios-2t",
+      "poster": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+      "descricao": "Terceira temporada de Jujutsu Kaisen.",
+      "generos": [],
+      "info": {
+        "Ano": "2026",
+        "Estúdio": "MAPPA"
+      },
+      "detalhado": true,
+      "episodios": [
+        {
+          "episodio": 1,
+          "nome": "Jujutsu Kaisen 3 Dublado Episódio 01",
+          "url": "https://animesdigital.org/video/a/134320l002",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+          "data": "11 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 2,
+          "nome": "Jujutsu Kaisen 3 Dublado Episódio 02",
+          "url": "https://animesdigital.org/video/a/134326j001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+          "data": "11 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 3,
+          "nome": "Jujutsu Kaisen 3 Dublado Episódio 03",
+          "url": "https://animesdigital.org/video/a/134406",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+          "data": "10 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 4,
+          "nome": "Jujutsu Kaisen 3 Dublado Episódio 04",
+          "url": "https://animesdigital.org/video/a/134482z001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+          "data": "10 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 5,
+          "nome": "Jujutsu Kaisen 3 Dublado Episódio 05",
+          "url": "https://animesdigital.org/video/a/134569b001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+          "data": "10 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 6,
+          "nome": "Jujutsu Kaisen 3 Dublado Episódio 06",
+          "url": "https://animesdigital.org/video/a/134782z001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+          "data": "10 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 7,
+          "nome": "Jujutsu Kaisen 3 Dublado Episódio 07",
+          "url": "https://animesdigital.org/video/a/134948z001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+          "data": "9 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 8,
+          "nome": "Jujutsu Kaisen 3 Dublado Episódio 08",
+          "url": "https://animesdigital.org/video/a/135156z001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+          "data": "9 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 9,
+          "nome": "Jujutsu Kaisen 3 Dublado Episódio 09",
+          "url": "https://animesdigital.org/video/a/135241",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+          "data": "9 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 10,
+          "nome": "Jujutsu Kaisen 3 Dublado Episódio 10",
+          "url": "https://animesdigital.org/video/a/135343z001",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+          "data": "9 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 11,
+          "nome": "Jujutsu Kaisen 3 Dublado Episódio 11",
+          "url": "https://animesdigital.org/video/a/135511",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+          "data": "8 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 12,
+          "nome": "Jujutsu Kaisen 3 Dublado Episódio 12",
+          "url": "https://animesdigital.org/video/a/135751",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/01/Jujutsu-Kaisen-3-Dublado.jpg",
+          "data": "8 meses atrás",
+          "hls": null,
           "blogger": null
         }
       ]
@@ -627707,6 +628566,134 @@
       ]
     },
     {
+      "nome": "Nippon Sangoku",
+      "tipo": "anime",
+      "audio": "legendado",
+      "url": "https://animesdigital.org/anime/a/nippon-sangoku-todos-os-episodios0034",
+      "poster": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+      "descricao": "Nippon Sangoku A história se passa em um futuro onde a civilização colapsou após várias guerras nuclear, desastres ambientais e crises políticas, o que levou o Japão a ser divido em 3 comandos e voltar a um estado semelhando ao período Sengoku, uma era conhecida por diversos conflitos e guerras. Em meio ao caos, cabe a um jovem gênio tentar reunir e reerguer o país, enfrentando várias inimigos poderosos em jogos politicos.",
+      "generos": [
+        "Drama",
+        "Ficção Científica",
+        "Guerra"
+      ],
+      "info": {
+        "Ano": "2026",
+        "Estúdio": "Studio Kafka"
+      },
+      "detalhado": true,
+      "episodios": [
+        {
+          "episodio": 1,
+          "nome": "Nippon Sangoku Episódio 01",
+          "url": "https://animesdigital.org/video/a/poc8o0wq",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+          "data": "8 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 2,
+          "nome": "Nippon Sangoku Episódio 02",
+          "url": "https://animesdigital.org/video/a/135615",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+          "data": "8 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 3,
+          "nome": "Nippon Sangoku Episódio 03",
+          "url": "https://animesdigital.org/video/a/135785",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+          "data": "8 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 4,
+          "nome": "Nippon Sangoku Episódio 04",
+          "url": "https://animesdigital.org/video/a/135871",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+          "data": "8 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 5,
+          "nome": "Nippon Sangoku Episódio 05",
+          "url": "https://animesdigital.org/video/a/135938",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+          "data": "8 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 6,
+          "nome": "Nippon Sangoku Episódio 06",
+          "url": "https://animesdigital.org/video/a/136055",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+          "data": "7 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 7,
+          "nome": "Nippon Sangoku Episódio 07",
+          "url": "https://animesdigital.org/video/a/136176",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+          "data": "7 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 8,
+          "nome": "Nippon Sangoku Episódio 08",
+          "url": "https://animesdigital.org/video/a/136332",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+          "data": "7 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 9,
+          "nome": "Nippon Sangoku Episódio 09",
+          "url": "https://animesdigital.org/video/a/136420",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+          "data": "7 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 10,
+          "nome": "Nippon Sangoku Episódio 10",
+          "url": "https://animesdigital.org/video/a/136486",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+          "data": "6 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 11,
+          "nome": "Nippon Sangoku Episódio 11",
+          "url": "https://animesdigital.org/video/a/136623",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+          "data": "6 meses atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 12,
+          "nome": "Nippon Sangoku Episódio 12",
+          "url": "https://animesdigital.org/video/a/136701",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/04/Nippon-SangokuEp.jpg",
+          "data": "6 meses atrás",
+          "hls": null,
+          "blogger": null
+        }
+      ]
+    },
+    {
       "nome": "Nisekoi",
       "tipo": "anime",
       "audio": "legendado",
@@ -634137,6 +635124,19 @@
           "blogger": null
         }
       ]
+    },
+    {
+      "nome": "Nrtshp004B",
+      "tipo": "anime",
+      "audio": "legendado",
+      "url": "https://animesdigital.org/anime/a/nrtshp004b",
+      "poster": "",
+      "descricao": "",
+      "generos": [],
+      "info": {},
+      "detalhado": false,
+      "episodios": [],
+      "nome_provisorio": true
     },
     {
       "nome": "Null Peta",
@@ -688543,6 +689543,133 @@
           "imagem": "https://animesdigital.org/wp-content/uploads/2026/09/assistir-tempal-item-no-chikara-todos-os-episodios-online-animes-online.jpg",
           "data": "19 horas atrás",
           "hls": "https://cdn-s01.mywallpaper-4k-image.net/stream/sv/t/tempal-item-no-chikara/08.mp4/index.m3u8",
+          "blogger": null
+        }
+      ]
+    },
+    {
+      "nome": "Overgeared Dublado",
+      "tipo": "anime",
+      "audio": "dublado",
+      "url": "https://animesdigital.org/anime/a/overgeared-dublado",
+      "poster": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+      "descricao": "Overgeared Dublado Greed tem o pior azar do mundo e está afundado em dívidas. Sua única saída? Um jogo de realidade virtual onde os jogadores ganham fama e fortuna no mundo real, mas até lá ele está tendo dificuldades. Tudo muda quando uma missão desafiadora o leva a se tornar o herdeiro de um ferreiro lendário. Seus atributos são zerados, mas ele está subindo de nível e criando itens realmente divinos.",
+      "generos": [
+        "Ação",
+        "Fantasia"
+      ],
+      "info": {
+        "Ano": "2026",
+        "Estúdio": "J.C.Staff"
+      },
+      "detalhado": true,
+      "episodios": [
+        {
+          "episodio": 1,
+          "nome": "Overgeared Dublado Episódio 01",
+          "url": "https://animesdigital.org/video/a/139973",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+          "data": "7 dias atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 2,
+          "nome": "Overgeared Dublado Episódio 02",
+          "url": "https://animesdigital.org/video/a/139974",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+          "data": "7 dias atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 3,
+          "nome": "Overgeared Dublado Episódio 03",
+          "url": "https://animesdigital.org/video/a/139975",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+          "data": "7 dias atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 4,
+          "nome": "Overgeared Dublado Episódio 04",
+          "url": "https://animesdigital.org/video/a/139976",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+          "data": "7 dias atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 5,
+          "nome": "Overgeared Dublado Episódio 05",
+          "url": "https://animesdigital.org/video/a/139977",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+          "data": "7 dias atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 6,
+          "nome": "Overgeared Dublado Episódio 06",
+          "url": "https://animesdigital.org/video/a/139978",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+          "data": "7 dias atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 7,
+          "nome": "Overgeared Dublado Episódio 07",
+          "url": "https://animesdigital.org/video/a/139979",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+          "data": "7 dias atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 8,
+          "nome": "Overgeared Dublado Episódio 08",
+          "url": "https://animesdigital.org/video/a/139980",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+          "data": "7 dias atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 9,
+          "nome": "Overgeared Dublado Episódio 09",
+          "url": "https://animesdigital.org/video/a/139981",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+          "data": "7 dias atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 10,
+          "nome": "Overgeared Dublado Episódio 10",
+          "url": "https://animesdigital.org/video/a/139982",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+          "data": "7 dias atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 11,
+          "nome": "Overgeared Dublado Episódio 11",
+          "url": "https://animesdigital.org/video/a/139983",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+          "data": "7 dias atrás",
+          "hls": null,
+          "blogger": null
+        },
+        {
+          "episodio": 12,
+          "nome": "Overgeared Dublado Episódio 12",
+          "url": "https://animesdigital.org/video/a/140043",
+          "imagem": "https://animesdigital.org/wp-content/uploads/2026/12/tempal-item-no-chikara-coverBR.jpg",
+          "data": "23 horas atrás",
+          "hls": null,
           "blogger": null
         }
       ]
