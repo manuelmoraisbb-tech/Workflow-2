@@ -4,7 +4,7 @@
 
 Comandos:
   db      [LISTAS.html...] [-o animes_db.json]   TUDO: todos os animes/filmes -> base JSON completa
-  eps     PAGINA [-o blogger.txt]     lista de episódios -> "ep|link do blogger"
+  eps     PAGINA [-o blogger.txt]     episódios -> Blogger (Base64/ROT13)
   tokens  ENTRADAS... [-o f.txt|.json] links blogger.com/video.g?token=... de HTML/MHTML/URL/JSON
   videos  ENTRADAS... [--fetch] [--json f.json]   links m3u8/mp4/... e episódios
   serie   resultado.html [-o links.json]          SERIES_INDEX (Base64 + XOR 92) -> JSON
@@ -22,7 +22,7 @@ Exemplos:
   python animes.py serie resultado.html
   python animes.py crawl te__2_.html --max-pages 50
 """
-import argparse, base64, email, gzip, html, json, re, sys, time
+import argparse, base64, codecs, email, gzip, html, json, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from collections import deque
 from email import policy
@@ -37,7 +37,9 @@ UA = ("Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 "
 DOMINIO = "animesdigital.org"
 
 RE_TOKEN = re.compile(r"https?://(?:www\.)?blogger\.com/video\.g\?token=[A-Za-z0-9_\-]+(?:&(?:amp;)?[A-Za-z0-9_.=%\-]+)*")
-RE_B64 = re.compile(r"https?://[^/\s\"'<>]+/([A-Za-z0-9+/_-]{20,}={0,2})/(\d+)/[^/?\s\"'<>]*\.mp4")
+RE_B64 = re.compile(r"""https?://[^/\s"'<>]+/([A-Za-z0-9+/_-]{20,}?)/(?:\d+/)?(\d+)/[^/?\s"'<>]*\.mp4""", re.I)
+RE_IFRAME = re.compile(r"""<iframe\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']""", re.I)
+RE_MP4_URL = re.compile(r"""https?://[^\s"'<>]+?\.mp4[^\s"'<>]*""", re.I)
 RE_EP = re.compile(r"""<a[^>]+href=["'](https?://[^"']+/video/[^"']+)["'][^>]*>(.*?)</a>""", re.I | re.S)
 EXT = r"(?:m3u8|mp4|mkv|webm|mpd|flv|mov)"
 RE_MEDIA = re.compile(r"https?://[^\s\"'<>\\()&]+\." + EXT + r"(?:\?[^\s\"'<>\\()]*)?", re.I)
@@ -133,17 +135,51 @@ def tokens(texto):
     return uniq(m.group(0) for m in RE_TOKEN.finditer(limpar(texto)))
 
 
-def post_do_link(texto):
-    """.../<base64 do post blogspot>/<N>/bg.mp4 -> (url_do_post, N)"""
-    m = RE_B64.search(limpar(texto))
+def decodifica_link(url):
+    """Devolve (url_do_post_blogspot, indice_do_video) ou None.
+
+    O caminho pode conter Base64 normal ou ROT13 aplicado ao Base64 e pode
+    usar os formatos /<codigo>/<indice>/bg.mp4 ou /<codigo>/0/<indice>/bg.mp4.
+    """
+    url = limpa_url(limpar(url or "").strip())
+    m = RE_B64.search(url)
     if not m:
         return None
-    try:
-        b = m.group(1).replace("-", "+").replace("_", "/")
-        post = base64.b64decode(b + "=" * (-len(b) % 4)).decode("utf-8")
-    except Exception:
-        return None
-    return (post, int(m.group(2))) if post.startswith("http") else None
+
+    codigo = m.group(1)
+    indice = int(m.group(2))
+    for candidato in (codigo, codecs.decode(codigo, "rot13")):
+        try:
+            b64 = candidato.replace("-", "+").replace("_", "/")
+            post = base64.b64decode(b64 + "=" * (-len(b64) % 4)).decode("utf-8").strip()
+            if post.startswith(("http://", "https://")):
+                return post, indice
+        except Exception:
+            continue
+    return None
+
+
+def acha_post(pagina_html, base_url=None):
+    """Procura nos iframes e no HTML bruto um URL que codifique o post Blogger."""
+    texto = limpar(pagina_html or "")
+    candidatos = [limpar(u) for u in RE_IFRAME.findall(texto)]
+    candidatos.extend(limpa_url(m.group(0)) for m in RE_MP4_URL.finditer(texto))
+
+    # Alguns HTML guardados usam caminhos relativos nos iframes.
+    if base_url:
+        candidatos = [urljoin(base_url, u) for u in candidatos]
+
+    for url in uniq(candidatos):
+        resultado = decodifica_link(url)
+        if resultado:
+            return resultado
+    return None
+
+
+def post_do_link(texto):
+    """Compatibilidade com as funções antigas: extrai (post, índice) do HTML/URL."""
+    direto = decodifica_link(texto)
+    return direto if direto else acha_post(texto)
 
 
 # ------------------------------------------------------------------- eps
@@ -161,7 +197,7 @@ def cmd_eps(a):
             if d:
                 post, idx = d
                 if post not in cache:
-                    cache[post] = tokens(baixar(post))
+                    cache[post] = tokens(baixar(post, ref=e["url"]))
                     time.sleep(a.delay)
                 if idx < len(cache[post]):
                     link = cache[post][idx]
@@ -227,8 +263,7 @@ def cmd_tokens(a):
     for r, o in tarefas:
         ls = []
         try:
-            m = RE_B64.match(o)
-            d = post_do_link(o) if m else None
+            d = post_do_link(o)
             if d:
                 post, n = d
                 if post not in cache:
@@ -689,27 +724,63 @@ def parse_detalhe(t):
     }
 
 
+_BLOGGER_POST_CACHE = {}
+
+
+def links_do_post(post, ref=None):
+    """Obtém e guarda em cache todos os tokens Blogger encontrados num post."""
+    if post not in _BLOGGER_POST_CACHE:
+        _BLOGGER_POST_CACHE[post] = tokens(baixar(post, ref=ref))
+    return _BLOGGER_POST_CACHE[post]
+
+
+def blogger_do_html(url, texto):
+    """Resolve um HTML para o token Blogger correspondente ao episódio, se existir."""
+    diretos = tokens(texto)
+    if diretos:
+        return diretos[0]
+
+    destino = acha_post(texto, url)
+    if not destino:
+        return None
+
+    post, indice = destino
+    try:
+        links = links_do_post(post, ref=url)
+    except Exception:
+        return None
+    return links[indice] if 0 <= indice < len(links) else None
+
+
 def extrair_players(url, pg):
-    """Página do episódio -> {'hls': m3u8 direto, 'blogger': link blogger}."""
+    """Página do episódio -> Player 2/iframe -> post Blogspot -> token Blogger.
+
+    Também continua a recolher o HLS direto do videohls.php e a resolver
+    endpoints /file/ usados pela versão anterior do site.
+    """
     t = limpar(pg)
-    res = {"hls": None, "blogger": None}
-    tk = tokens(t)
-    if tk:
-        res["blogger"] = tk[0]
+    res = {"hls": None, "blogger": blogger_do_html(url, t)}
+
     cands = uniq(limpa_url(m.group(0)) for m in RE_PLAY.finditer(t))
     for c in cands:
-        m = re.search(r"videohls\.php\?d=([^&\s]+)", c)
+        m = re.search(r"videohls\.php\?d=([^&\s]+)", c, re.I)
         if m:
             res["hls"] = res["hls"] or unquote(m.group(1))
-        elif "/file/" in c and not res["blogger"]:
-            body = limpar(baixar(c, ref=url))
-            tk = tokens(body)
-            if tk:
-                res["blogger"] = tk[0]
-            mm = re.search(r"videohls\.php\?d=([^&\s]+)", body)
-            if mm:
-                res["hls"] = res["hls"] or unquote(mm.group(1))
+            continue
+
+        if "/file/" in c and not res["blogger"]:
+            try:
+                corpo = baixar(c, ref=url)
+                res["blogger"] = blogger_do_html(c, corpo)
+                mm = re.search(r"videohls\.php\?d=([^&\s]+)", limpar(corpo), re.I)
+                if mm:
+                    res["hls"] = res["hls"] or unquote(mm.group(1))
+            except Exception:
+                # Um endpoint /file/ pode estar indisponível; não impede procurar HLS
+                # ou o Blogger noutros elementos da página.
+                continue
     return res
+
 
 
 def paralelo(fn, itens, workers, delay):
@@ -964,19 +1035,20 @@ def cmd_db(a):
 
     # ---------------- fase 3: links de cada episódio (blogger + hls)
     if "3" in a.fases:
-        pend = [x for x in alvo if any(not (e.get("hls") or e.get("blogger")) for e in x["episodios"])]
+        pend = [x for x in alvo if any(not (e.get("hls") and e.get("blogger")) for e in x["episodios"])]
         if a.max_animes:
             pend = pend[:a.max_animes]
-        print(f"Fase 3: links de {sum(1 for x in pend for e in x['episodios'] if not (e.get('hls') or e.get('blogger')))} "
+        print(f"Fase 3: links de {sum(1 for x in pend for e in x['episodios'] if not (e.get('hls') and e.get('blogger')))} "
               f"episódios em {len(pend)} títulos")
 
         def links(e):
             r = extrair_players(e["url"], baixar(e["url"]))
-            e["hls"], e["blogger"] = r["hls"], r["blogger"]
+            e["hls"] = r["hls"] or e.get("hls")
+            e["blogger"] = r["blogger"] or e.get("blogger")
             return r
 
         for an in pend:
-            falta = sorted((e for e in an["episodios"] if not (e.get("hls") or e.get("blogger"))),
+            falta = sorted((e for e in an["episodios"] if not (e.get("hls") and e.get("blogger"))),
                            key=lambda e: (e["episodio"] is None, e["episodio"] or 0))
             ok = 0
             print(f"\n» {an['nome']} ({len(falta)} eps)")
